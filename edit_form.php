@@ -27,7 +27,7 @@ require_once($CFG->dirroot .'/blocks/openai_chat/lib.php');
 class block_openai_chat_edit_form extends block_edit_form {
 
     protected function specific_definition($mform) {
-        $block_id = $this->_ajaxformdata["blockid"];
+        $block_id = $this->block->instance->id;
         $type = get_type_to_display();
 
         $mform->addElement('header', 'config_header', get_string('blocksettings', 'block'));
